@@ -1,0 +1,38 @@
+.parent {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.children{
+    flex-grow: 1;  
+    flex-shrink: 1;
+    flex-basis: auto;
+
+}
+/* 0 means false, 1 means true 
+by default these values are set to 0 1 and auto*/
+/* flex: 1 1 auto; */
+
+/* if you want flexible layout use flexbox, if you want to have a full control
+of the items use grid*/
+
+.parent {
+    display: grid;
+    gap: 1rem;
+    /* grid-template-columns: 1fr 1fr; */
+    /* grid-template-columns: 20% 80%; */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.children:nth-child(1),
+.children:nth-child(2),
+.children:nth-child(5) {
+    grid-column: span 2;
+}
+ 
+
+
+
+
+
